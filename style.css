@@ -1,0 +1,64 @@
+* {font-family: 'Open Sans', sans-serif;}
+* {margin: 0; padding: 0; box-sizing: border-box;}
+body {background-color: rgb(241, 249, 250);}
+
+h1 {font-family: 'montserrat', sans-serif;}
+
+.titolo-articolo {
+    font-family: 'montserrat', sans-serif; 
+    color: rgb(26, 126, 129);}
+
+nav {
+    width: 100%;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.342), rgba(102, 194, 197, 0.658)), url(./media/pattern1.jpg);
+    background-size: 435px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;}
+
+header {
+    background-image: url(./media/header.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 50vh;
+    background-attachment: fixed;
+    text-align: center;}  
+    
+
+h3 {color: white;
+font-size: 50px;}    
+
+.articolo {
+    background-color: rgb(241, 249, 250);}
+ 
+
+.logoaulab {height: 200px;
+    width: 200px;}
+.link {
+    text-decoration: none;
+    color: rgb(59, 66, 107);
+    font-weight: bold;
+font-size: 30px;}
+
+ul {list-style-type: none;
+padding: 0;
+margin: 0;
+display: flex;
+gap: 20px;
+}    
+
+
+.linkhome {
+    color: white;
+    text-decoration: none;
+    font-size: 30px;}
+
+.buttonarticle {
+    background-color: rgb(18, 83, 83);
+    color: white;}
+.buttonarticle:hover {
+    background-color: rgb(206, 209, 39) ;
+    color: black;}
+
+
